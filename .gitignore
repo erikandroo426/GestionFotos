@@ -1,0 +1,25 @@
+# Imágenes usadas localmente para reconocimiento facial
+conocidos/*
+pruebas/*
+resultados/*
+
+# Mantener las carpetas en GitHub
+!conocidos/.gitkeep
+!pruebas/.gitkeep
+!resultados/.gitkeep
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos de PyCharm
+.idea/
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+__MACOSX/

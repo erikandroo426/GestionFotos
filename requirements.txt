@@ -1,0 +1,2 @@
+deepface==0.0.100
+opencv-python==4.13.0.92
